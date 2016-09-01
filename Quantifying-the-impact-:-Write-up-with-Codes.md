@@ -1,4 +1,4 @@
-![Decison Tree](C:\Users\Ritesh Kumar\R\Decision Tree.png)
+``![Decison Tree](C:\Users\Ritesh Kumar\R\Decision Tree.png)
 # Objective: With the help of the link mentioned below and data set made available by the authors on the study of the Wearable computing (wearable censors) tom measure the impact of how well a particular physical activity is execution.
 The focus had always been on the quantum of the various exercise done but not on the manner in which they are executed.
 
